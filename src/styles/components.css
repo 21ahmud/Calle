@@ -1,0 +1,66 @@
+
+.store-button {
+  @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-store-primary hover:bg-opacity-90 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-store-primary;
+}
+
+.store-button-secondary {
+  @apply inline-flex items-center justify-center px-6 py-3 border border-store-secondary text-base font-medium rounded-md text-store-secondary bg-transparent hover:bg-store-secondary hover:text-white transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-store-secondary;
+}
+
+.store-button-accent {
+   @apply inline-flex items-center justify-center px-5 py-2.5 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-store-accent hover:bg-opacity-90 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-store-accent;
+}
+
+.product-card {
+  @apply bg-store-bg-alt rounded-lg shadow-subtle overflow-hidden transition-all duration-300 ease-in-out border border-transparent hover:border-store-primary hover:shadow-interactive;
+}
+
+.product-card-image-wrapper {
+  @apply aspect-[4/3] bg-gray-100 dark:bg-gray-800 overflow-hidden relative;
+}
+
+.product-card-image {
+  @apply w-full h-full object-cover transition-transform duration-500 group-hover:scale-105;
+}
+
+.store-input {
+  @apply w-full px-4 py-2.5 rounded-md bg-store-bg-alt border border-gray-300 dark:border-gray-600 focus:ring-2 focus:ring-store-primary focus:border-transparent outline-none transition-all duration-300 text-sm;
+}
+.dark .store-input {
+   @apply bg-store-bg text-store-text placeholder-gray-500;
+}
+
+.section-heading {
+  @apply text-3xl md:text-4xl font-bold text-center mb-10 md:mb-12 relative text-store-text;
+}
+.section-heading::after {
+  content: '';
+  @apply block w-24 h-1 bg-gradient-to-r from-store-secondary to-store-primary mx-auto mt-4 rounded-full;
+}
+
+.store-nav-link {
+  @apply text-store-text hover:text-store-primary dark:text-gray-300 dark:hover:text-store-primary transition-colors duration-300 font-medium relative text-sm;
+}
+
+.store-nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: hsl(var(--store-accent));
+  transition: width 0.3s ease-in-out;
+}
+.store-nav-link:hover::after,
+.store-nav-link.active::after {
+  width: 100%;
+}
+
+.cart-item {
+  @apply flex items-center gap-4 p-4 border-b border-gray-200 dark:border-gray-700;
+}
+
+.filter-group-title {
+  @apply text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-3;
+}
